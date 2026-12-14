@@ -68,11 +68,11 @@
     .entry-veil {
       position: absolute;
       inset: 0;
-      background: radial-gradient(
-        circle 380px at var(--mx, 50%) var(--my, 46%),
-        rgba(246, 196, 83, 0.08) 0%,
-        rgba(17, 24, 39, 0.45) 42%,
-        rgba(17, 24, 39, 0.88) 80%
+      background: linear-gradient(
+        180deg,
+        rgba(17, 24, 39, 0.56) 0%,
+        rgba(17, 24, 39, 0.42) 45%,
+        rgba(17, 24, 39, 0.78) 100%
       );
       pointer-events: none;
     }
@@ -724,16 +724,6 @@
 
   <script>
     const entryEl = document.getElementById('entry');
-    const veilEl = document.getElementById('entry-veil');
-
-    if (entryEl && veilEl) {
-      entryEl.addEventListener('pointermove', (e) => {
-        const x = (e.clientX / window.innerWidth) * 100;
-        const y = (e.clientY / window.innerHeight) * 100;
-        veilEl.style.setProperty('--mx', x.toFixed(2) + '%');
-        veilEl.style.setProperty('--my', y.toFixed(2) + '%');
-      });
-    }
 
     function enterSite() {
       entryEl.classList.add('hidden');
