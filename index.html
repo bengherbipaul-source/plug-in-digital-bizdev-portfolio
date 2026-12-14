@@ -4,671 +4,589 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#f7f2e8">
-  <title>Paul Bengherbi | Carnet BizDev pour Plug In Digital</title>
-  <meta name="description" content="Cas pratique Business Development Mobile, PC, Console et Buy & Play autour de Caravan SandWitch pour Plug In Digital.">
+  <meta name="theme-color" content="#f5f1e8">
+  <title>Paul Bengherbi — Notes BizDev pour Plug In Digital</title>
+  <meta name="description" content="Notes de Business Development Mobile, PC, Console et Buy & Play autour de Caravan SandWitch pour Plug In Digital.">
   <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Sans+3:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Work+Sans:wght@400;500;600&display=swap">
   <style>
     :root {
-      --stone: #f7f2e8;
-      --stone-deep: #ece4d4;
-      --paper: #fffdf9;
-      --petrol: #12344d;
-      --petrol-soft: #264d68;
-      --terracotta: #c8553d;
-      --terracotta-soft: #f9e6e1;
-      --pine: #2a6f5b;
-      --pine-soft: #e3f1ec;
-      --ochre: #d99b26;
-      --ink: #172734;
-      --ink-muted: #526373;
-      --line: #d5cbb8;
-      --font-serif: 'Fraunces', Georgia, serif;
-      --font-sans: 'Source Sans 3', -apple-system, sans-serif;
-      --font-mono: 'IBM Plex Mono', monospace;
+      --bg: #f5f1e8;
+      --surface: #fbf9f4;
+      --ink: #1a242b;
+      --ink-soft: #4e5b64;
+      --accent: #b84a32;
+      --deep: #153447;
+      --rule: #d8d0c2;
+      --rule-strong: #1a242b;
+      --font-display: 'Instrument Serif', Georgia, serif;
+      --font-editorial: 'Newsreader', Georgia, serif;
+      --font-sans: 'Work Sans', -apple-system, sans-serif;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
       font-family: var(--font-sans);
-      background-color: var(--stone);
+      background-color: var(--bg);
       color: var(--ink);
-      line-height: 1.62;
-      font-size: 16px;
-      overflow-x: hidden;
+      line-height: 1.68;
+      font-size: 15.5px;
       -webkit-font-smoothing: antialiased;
     }
     a { color: inherit; }
 
     /* ===================================================================== */
-    /* TOP EDITORIAL HEADER (UNDERLINE TABS, NO PILLS, LIGHT MAGAZINE STYLE) */
+    /* MINIMAL EDITORIAL HEADER (SINGLE FINE RULE, NO BOXES, NO PILLS)       */
     /* ===================================================================== */
-    .site-header {
+    header.masthead {
       position: sticky;
       top: 0;
       z-index: 900;
-      background: rgba(247, 242, 232, 0.94);
-      backdrop-filter: blur(10px);
-      border-bottom: 2px solid var(--petrol);
+      background: rgba(245, 241, 232, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--rule);
     }
-    .header-inner {
-      max-width: 1180px;
+    .masthead-inner {
+      max-width: 1080px;
       margin: 0 auto;
-      padding: 16px 24px;
+      padding: 18px 28px;
       display: flex;
-      align-items: center;
+      align-items: baseline;
       justify-content: space-between;
-      gap: 20px;
+      gap: 24px;
       flex-wrap: wrap;
     }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
+    .masthead-id {
+      font-family: var(--font-editorial);
+      font-size: 17px;
+      font-weight: 500;
+      color: var(--ink);
       cursor: pointer;
       text-decoration: none;
     }
-    .brand-stamp {
-      width: 34px;
-      height: 34px;
-      border-radius: 10px;
-      background: var(--terracotta);
-      color: var(--paper);
-      font-family: var(--font-serif);
-      font-weight: 700;
-      font-size: 17px;
-      display: grid;
-      place-items: center;
-      border: 2px solid var(--petrol);
+    .masthead-id span {
+      color: var(--ink-soft);
+      font-size: 14px;
+      margin-left: 10px;
+      font-family: var(--font-sans);
+      font-weight: 400;
     }
-    .brand-text strong {
-      display: block;
-      font-family: var(--font-serif);
-      font-size: 18px;
-      line-height: 1.1;
-      color: var(--petrol);
-    }
-    .brand-text span {
-      font-family: var(--font-mono);
-      font-size: 11px;
-      color: var(--ink-muted);
-      letter-spacing: 0.4px;
-    }
-    .tab-nav {
+    nav.primary {
       display: flex;
-      align-items: center;
-      gap: 22px;
+      gap: 24px;
       flex-wrap: wrap;
     }
-    .nav-item {
+    nav.primary button {
       background: none;
       border: none;
-      border-bottom: 2.5px solid transparent;
-      padding: 6px 2px;
+      padding: 2px 0;
       font-family: var(--font-sans);
-      font-size: 14.5px;
-      font-weight: 600;
-      color: var(--ink-muted);
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--ink-soft);
       cursor: pointer;
+      border-bottom: 1.5px solid transparent;
       transition: color 0.2s, border-color 0.2s;
     }
-    .nav-item:hover { color: var(--petrol); }
-    .nav-item.active {
-      color: var(--terracotta);
-      border-bottom-color: var(--terracotta);
+    nav.primary button:hover { color: var(--ink); }
+    nav.primary button.active {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
     }
 
     /* ===================================================================== */
-    /* LAYOUT & EDITORIAL CONTAINERS                                         */
+    /* VIEWS & ASYMMETRIC MAGAZINE GRID                                      */
     /* ===================================================================== */
     .view-panel { display: none; }
     .view-panel.active { display: block; }
-    .container { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
-    .section { padding: 56px 0; }
-    .section-alt { background: var(--stone-deep); padding: 56px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .wrap {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 56px 28px 80px;
+    }
 
-    .mono-tag {
-      display: inline-block;
-      font-family: var(--font-mono);
-      font-size: 11.5px;
-      font-weight: 500;
-      letter-spacing: 0.6px;
+    .eyebrow {
+      font-size: 12px;
+      letter-spacing: 1.2px;
       text-transform: uppercase;
-      color: var(--terracotta);
-      background: var(--terracotta-soft);
-      padding: 4px 10px;
-      border-radius: 6px;
+      color: var(--accent);
+      font-weight: 600;
       margin-bottom: 14px;
     }
-    .mono-tag.pine { color: var(--pine); background: var(--pine-soft); }
-
     h1 {
-      font-family: var(--font-serif);
-      font-size: clamp(34px, 4.4vw, 54px);
-      font-weight: 700;
+      font-family: var(--font-display);
+      font-size: clamp(44px, 6vw, 72px);
+      font-weight: 400;
+      line-height: 1.02;
+      color: var(--ink);
+      letter-spacing: -0.4px;
+      max-width: 820px;
+    }
+    h1 em { font-style: italic; color: var(--deep); }
+    h2 {
+      font-family: var(--font-display);
+      font-size: clamp(32px, 4vw, 48px);
+      font-weight: 400;
       line-height: 1.08;
-      color: var(--petrol);
-      letter-spacing: -0.6px;
+      color: var(--ink);
       margin-bottom: 16px;
     }
-    h2 {
-      font-family: var(--font-serif);
-      font-size: clamp(26px, 3vw, 36px);
-      font-weight: 700;
-      line-height: 1.16;
-      color: var(--petrol);
-      margin-bottom: 12px;
-    }
     h3 {
-      font-family: var(--font-serif);
-      font-size: 20px;
-      font-weight: 700;
-      color: var(--petrol);
+      font-family: var(--font-editorial);
+      font-size: 21px;
+      font-weight: 500;
+      color: var(--ink);
       margin-bottom: 8px;
     }
-    .lead {
-      font-size: 17px;
-      color: var(--ink-muted);
-      max-width: 740px;
-      line-height: 1.65;
+    p.standfirst {
+      font-family: var(--font-editorial);
+      font-size: 20px;
+      line-height: 1.58;
+      color: var(--ink-soft);
+      max-width: 680px;
+      margin-top: 20px;
     }
 
-    /* ===================================================================== */
-    /* PRINT-STYLE HERO (TWO-COLUMN BRIGHT EDITORIAL, OFFSET SHADOW FRAME)   */
-    /* ===================================================================== */
-    .hero-split {
-      display: grid;
-      grid-template-columns: 1.05fr 1fr;
-      gap: 44px;
-      align-items: center;
-      padding: 52px 0 44px;
+    /* Full-bleed editorial photograph */
+    .lead-figure {
+      margin: 38px 0 44px;
     }
-    .hero-note {
-      margin-top: 22px;
-      padding: 18px 20px;
-      background: var(--paper);
-      border: 1.5px solid var(--petrol);
-      border-radius: 12px;
-      box-shadow: 5px 5px 0 var(--petrol);
-      font-size: 14.5px;
-      color: var(--ink);
-    }
-    .hero-note strong {
-      display: block;
-      font-family: var(--font-mono);
-      font-size: 11.5px;
-      text-transform: uppercase;
-      color: var(--pine);
-      margin-bottom: 6px;
-    }
-    .hero-frame {
-      background: var(--paper);
-      border: 2px solid var(--petrol);
-      border-radius: 18px;
-      overflow: hidden;
-      box-shadow: 10px 10px 0 var(--terracotta);
-    }
-    .hero-frame img {
+    .lead-figure img {
       width: 100%;
-      height: 360px;
+      max-height: 440px;
       object-fit: cover;
       object-position: center 45%;
       display: block;
     }
-    .hero-frame-cap {
-      padding: 14px 18px;
+    .lead-figure figcaption {
       display: flex;
       justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      border-top: 2px solid var(--petrol);
-      font-family: var(--font-mono);
-      font-size: 11.5px;
-      color: var(--petrol);
-      background: var(--paper);
-    }
-    .hero-actions {
-      display: flex;
-      gap: 12px;
+      gap: 16px;
       flex-wrap: wrap;
-      margin-top: 24px;
+      font-size: 12.5px;
+      color: var(--ink-soft);
+      padding-top: 10px;
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 12px;
     }
-    .btn-primary {
-      padding: 12px 22px;
-      border-radius: 10px;
-      border: 2px solid var(--petrol);
-      background: var(--terracotta);
-      color: var(--paper);
-      font-family: var(--font-sans);
-      font-size: 14.5px;
-      font-weight: 700;
-      cursor: pointer;
-      box-shadow: 4px 4px 0 var(--petrol);
-      transition: transform 0.15s ease, box-shadow 0.15s ease;
-    }
-    .btn-primary:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--petrol); }
-    .btn-secondary {
-      padding: 12px 22px;
-      border-radius: 10px;
-      border: 2px solid var(--petrol);
-      background: var(--paper);
-      color: var(--petrol);
-      font-family: var(--font-sans);
-      font-size: 14.5px;
-      font-weight: 700;
-      cursor: pointer;
-      transition: background 0.2s;
-    }
-    .btn-secondary:hover { background: var(--stone-deep); }
 
-    /* ===================================================================== */
-    /* CARDS & GRIDS (SOFT ROUNDED PRINT CARDS)                              */
-    /* ===================================================================== */
-    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
-    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
-    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+    /* Editorial asymmetric 2-column intro (margin note + main column) */
+    .editorial-row {
+      display: grid;
+      grid-template-columns: 240px 1fr;
+      gap: 48px;
+      padding: 36px 0;
+      border-top: 1px solid var(--rule);
+      align-items: start;
+    }
+    .margin-label {
+      font-size: 12.5px;
+      color: var(--ink-soft);
+      line-height: 1.55;
+    }
+    .margin-label strong {
+      display: block;
+      font-size: 13px;
+      color: var(--ink);
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .body-col p {
+      font-size: 16px;
+      color: var(--ink);
+      margin-bottom: 16px;
+      max-width: 660px;
+    }
+    .body-col p:last-child { margin-bottom: 0; }
 
-    .paper-card {
-      background: var(--paper);
-      border: 1.5px solid var(--petrol);
-      border-radius: 14px;
-      padding: 24px;
+    /* Table of contents list (NO CARDS, NO 3-BOX GRID) */
+    .toc-list {
+      border-top: 1px solid var(--rule-strong);
+      margin-top: 12px;
+    }
+    .toc-row {
+      display: grid;
+      grid-template-columns: 240px 1fr auto;
+      gap: 32px;
+      align-items: baseline;
+      padding: 24px 0;
+      border-bottom: 1px solid var(--rule);
+      cursor: pointer;
+      transition: background 0.2s, padding-left 0.2s;
+    }
+    .toc-row:hover {
+      background: rgba(21, 52, 71, 0.04);
+      padding-left: 10px;
+    }
+    .toc-row .toc-title {
+      font-family: var(--font-display);
+      font-size: 28px;
+      color: var(--ink);
+      line-height: 1.1;
+    }
+    .toc-row p {
+      font-size: 14.5px;
+      color: var(--ink-soft);
+    }
+    .toc-row .toc-go {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+
+    /* Editorial Diptych (asymmetric 2-image spread) */
+    .diptych {
+      display: grid;
+      grid-template-columns: 1.35fr 0.85fr;
+      gap: 24px;
+      margin: 36px 0 44px;
+      align-items: stretch;
+    }
+    .diptych img {
+      width: 100%;
+      height: 360px;
+      object-fit: cover;
+      display: block;
+    }
+    .diptych-aside {
+      background: var(--deep);
+      color: var(--surface);
+      padding: 30px 28px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 14px;
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-    }
-    .paper-card.clickable { cursor: pointer; }
-    .paper-card.clickable:hover {
-      transform: translate(-3px, -3px);
-      box-shadow: 6px 6px 0 var(--petrol);
-    }
-    .paper-card p { font-size: 14.5px; color: var(--ink-muted); }
-    .card-link {
-      font-family: var(--font-mono);
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--terracotta);
-      padding-top: 10px;
-      border-top: 1px dashed var(--line);
-    }
-
-    .petrol-card {
-      background: var(--petrol);
-      color: var(--paper);
-      border-radius: 14px;
-      padding: 24px;
-    }
-    .petrol-card h3 { color: var(--paper); }
-    .petrol-card p { font-size: 14.5px; color: rgba(255, 253, 249, 0.85); }
-    .petrol-card .mono-tag { background: rgba(255, 253, 249, 0.14); color: #f6c453; }
-
-    /* Visual Split on Case Study */
-    .feature-spread {
-      display: grid;
-      grid-template-columns: 1.1fr 1fr;
-      gap: 28px;
-      align-items: center;
-      margin: 28px 0 36px;
-      background: var(--paper);
-      border: 2px solid var(--petrol);
-      border-radius: 18px;
-      overflow: hidden;
-      box-shadow: 8px 8px 0 var(--petrol);
-    }
-    .feature-spread img { width: 100%; height: 100%; min-height: 320px; object-fit: cover; display: block; }
-    .feature-spread-body { padding: 28px 30px; }
-    .feature-spread-body p { font-size: 15px; color: var(--ink-muted); margin-bottom: 12px; }
-
-    /* Lifecycle Interactive Tabs */
-    .phase-bar {
-      display: flex;
-      gap: 10px;
-      flex-wrap: wrap;
-      margin: 26px 0 20px;
-    }
-    .phase-btn {
-      padding: 11px 18px;
-      border-radius: 10px;
-      border: 1.5px solid var(--petrol);
-      background: var(--paper);
-      color: var(--petrol);
-      font-family: var(--font-sans);
-      font-size: 14px;
-      font-weight: 700;
-      cursor: pointer;
-      transition: all 0.2s;
-    }
-    .phase-btn:hover { background: var(--stone-deep); }
-    .phase-btn.active {
-      background: var(--petrol);
-      color: var(--paper);
-      box-shadow: 4px 4px 0 var(--terracotta);
-    }
-    .phase-sheet {
-      background: var(--paper);
-      border: 2px solid var(--petrol);
-      border-radius: 16px;
-      padding: 30px;
-    }
-    .phase-cols {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
       gap: 18px;
-      margin-top: 22px;
     }
-    .phase-box {
-      background: var(--stone);
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      padding: 18px;
+    .diptych-aside h3 {
+      color: var(--surface);
+      font-family: var(--font-display);
+      font-size: 28px;
+      font-weight: 400;
+      line-height: 1.12;
     }
-    .phase-box strong {
-      display: block;
-      font-family: var(--font-mono);
-      font-size: 11px;
-      text-transform: uppercase;
-      color: var(--pine);
-      margin-bottom: 8px;
+    .diptych-aside p {
+      font-size: 14.5px;
+      color: rgba(251, 249, 244, 0.84);
     }
-    .phase-box p { font-size: 14px; color: var(--ink); }
 
-    /* Filterable KPI Table */
-    .filter-bar { display: flex; gap: 8px; flex-wrap: wrap; }
-    .filter-chip {
-      padding: 7px 14px;
-      border-radius: 8px;
-      border: 1.5px solid var(--petrol);
-      background: var(--paper);
-      color: var(--petrol);
-      font-family: var(--font-mono);
-      font-size: 12px;
+    /* Lifecycle Selector (underlined text tabs + asymmetric 2-col sheet) */
+    .phase-nav {
+      display: flex;
+      gap: 28px;
+      flex-wrap: wrap;
+      border-bottom: 1px solid var(--rule);
+      margin: 34px 0 28px;
+    }
+    .phase-link {
+      background: none;
+      border: none;
+      border-bottom: 2px solid transparent;
+      padding: 10px 0 12px;
+      font-family: var(--font-editorial);
+      font-size: 18px;
+      color: var(--ink-soft);
       cursor: pointer;
+      transition: color 0.2s, border-color 0.2s;
     }
-    .filter-chip.active, .filter-chip:hover {
-      background: var(--terracotta);
-      color: var(--paper);
-      border-color: var(--petrol);
+    .phase-link:hover { color: var(--ink); }
+    .phase-link.active {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
     }
-    .table-wrap {
-      margin-top: 22px;
-      background: var(--paper);
-      border: 2px solid var(--petrol);
-      border-radius: 14px;
-      overflow-x: auto;
+    .phase-layout {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 48px;
+      align-items: start;
     }
-    table { width: 100%; border-collapse: collapse; }
+    .spec-list { border-top: 1px solid var(--rule-strong); }
+    .spec-item {
+      padding: 16px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+    .spec-item dt {
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 5px;
+    }
+    .spec-item dd { font-size: 14.5px; color: var(--ink); }
+
+    /* Clean Financial-Style KPI Table */
+    .kpi-filters {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+      margin: 26px 0 16px;
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 10px;
+    }
+    .kpi-filter {
+      background: none;
+      border: none;
+      font-family: var(--font-sans);
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--ink-soft);
+      cursor: pointer;
+      padding: 2px 0;
+    }
+    .kpi-filter:hover { color: var(--ink); }
+    .kpi-filter.active { color: var(--accent); font-weight: 600; text-decoration: underline; text-underline-offset: 6px; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 8px;
+    }
     th, td {
       text-align: left;
-      padding: 15px 18px;
-      border-bottom: 1px solid var(--line);
-      font-size: 14px;
+      padding: 16px 14px 16px 0;
+      border-bottom: 1px solid var(--rule);
       vertical-align: top;
+      font-size: 14.5px;
     }
-    tr:last-child td { border-bottom: none; }
     th {
-      background: var(--stone-deep);
-      font-family: var(--font-mono);
-      font-size: 11px;
+      font-size: 11.5px;
       text-transform: uppercase;
-      letter-spacing: 0.8px;
-      color: var(--petrol);
+      letter-spacing: 1px;
+      color: var(--ink-soft);
+      font-weight: 600;
+      border-bottom: 1.5px solid var(--rule-strong);
     }
 
     footer {
-      background: var(--petrol);
-      color: rgba(255, 253, 249, 0.8);
-      padding: 28px 24px;
+      border-top: 1px solid var(--rule);
+      padding: 28px;
       font-size: 13px;
-      margin-top: 40px;
+      color: var(--ink-soft);
     }
     .footer-inner {
-      max-width: 1180px;
+      max-width: 1080px;
       margin: 0 auto;
       display: flex;
       justify-content: space-between;
-      align-items: center;
       flex-wrap: wrap;
       gap: 12px;
     }
 
-    @media (max-width: 980px) {
-      .hero-split, .grid-4, .grid-3, .grid-2, .feature-spread, .phase-cols { grid-template-columns: 1fr; }
+    @media (max-width: 860px) {
+      .editorial-row, .toc-row, .diptych, .phase-layout { grid-template-columns: 1fr; gap: 18px; }
+      .wrap { padding: 36px 20px 60px; }
     }
   </style>
 </head>
 <body>
 
-  <!-- LIGHT EDITORIAL HEADER -->
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" onclick="switchView('home')">
-        <span class="brand-stamp">P</span>
-        <span class="brand-text">
-          <strong>Carnet BizDev</strong>
-          <span>Plug In Digital · Montpellier</span>
-        </span>
-      </a>
-      <nav class="tab-nav" aria-label="Navigation principale">
-        <button class="nav-item active" data-view="home" onclick="switchView('home')">Synthèse</button>
-        <button class="nav-item" data-view="case" onclick="switchView('case')">Cas Caravan SandWitch</button>
-        <button class="nav-item" data-view="lifecycle" onclick="switchView('lifecycle')">Cycle &amp; Buy &amp; Play</button>
-        <button class="nav-item" data-view="kpis" onclick="switchView('kpis')">KPIs Distribution</button>
-        <button class="nav-item" data-view="plan90" onclick="switchView('plan90')">90 premiers jours</button>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="masthead-id" onclick="switchView('home')">Paul Bengherbi <span>Notes BizDev · Plug In Digital</span></a>
+      <nav class="primary" aria-label="Navigation principale">
+        <button class="active" data-view="home" onclick="switchView('home')">Sommaire</button>
+        <button data-view="case" onclick="switchView('case')">Caravan SandWitch</button>
+        <button data-view="lifecycle" onclick="switchView('lifecycle')">Cycle &amp; Buy &amp; Play</button>
+        <button data-view="kpis" onclick="switchView('kpis')">KPIs Distribution</button>
+        <button data-view="plan90" onclick="switchView('plan90')">90 premiers jours</button>
       </nav>
     </div>
   </header>
 
-  <!-- VIEW 1: SYNTHÈSE / HOME -->
+  <!-- VIEW 1: SOMMAIRE -->
   <main id="view-home" class="view-panel active">
-    <section class="container">
-      <div class="hero-split">
-        <div>
-          <span class="mono-tag">Business Developer Mobile, PC &amp; Console</span>
-          <h1>Prolonger la vie commerciale d'un jeu sur chaque plateforme</h1>
-          <p class="lead">Une lecture concrète de la distribution multi-plateformes appliquée à Caravan SandWitch (Dear Villagers / Plug In Digital), du lancement PC et Console au portage Mobile d'août 2026 jusqu'aux accords Cloud et Buy &amp; Play.</p>
+    <div class="wrap">
+      <div class="eyebrow">Business Developer Mobile, PC &amp; Console · Montpellier</div>
+      <h1>Prolonger la vie commerciale d'un jeu, <em>de Steam au Mobile et au Cloud.</em></h1>
+      <p class="standfirst">Un carnet de travail construit autour d'un titre phare de Dear Villagers, Caravan SandWitch, pour illustrer concrètement une démarche de distribution multi-plateformes, de synergies Buy &amp; Play et de suivi par KPIs.</p>
 
-          <div class="hero-actions">
-            <button class="btn-primary" onclick="switchView('case')">Explorer le cas Caravan SandWitch</button>
-            <button class="btn-secondary" onclick="switchView('kpis')">Voir les KPIs métier</button>
-          </div>
+      <figure class="lead-figure">
+        <img src="assets/caravan_hero.jpg" alt="Caravan SandWitch, Studio Plane Toast et Dear Villagers">
+        <figcaption>
+          <span>Caravan SandWitch (Studio Plane Toast / Dear Villagers)</span>
+          <span>PC, PS5, Nintendo Switch (sept. 2024) · Double Pégases (mars 2025) · iOS &amp; Android (août 2026)</span>
+        </figcaption>
+      </figure>
 
-          <div class="hero-note">
-            <strong>Cadre de ce support</strong>
-            Conçu uniquement à partir de données publiques vérifiées, ce carnet ne présume pas des contrats ni des outils internes de Plug In Digital. Il illustre simplement une méthode de travail structurée autour du cycle de vie catalogue, des synergies Buy &amp; Play et du suivi par KPIs.
-          </div>
+      <div class="editorial-row">
+        <div class="margin-label">
+          <strong>Cadre de la démarche</strong>
+          Données publiques uniquement<br>Montpellier · 2027
         </div>
-
-        <figure class="hero-frame">
-          <img src="assets/caravan_hero.jpg" alt="Caravan SandWitch édité par Dear Villagers">
-          <figcaption class="hero-frame-cap">
-            <span>Caravan SandWitch · Dear Villagers</span>
-            <span>PC · PS5 · Switch · iOS · Android</span>
-          </figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section class="section-alt">
-      <div class="container">
-        <span class="mono-tag pine">Quatre volets opérationnels</span>
-        <h2>Parcourir le dossier</h2>
-        <div class="grid-4" style="margin-top: 22px;">
-          <article class="paper-card clickable" onclick="switchView('case')">
-            <div>
-              <h3>Cas Caravan SandWitch</h3>
-              <p>Chronologie réelle du jeu (septembre 2024 PC/Console, double Pégases 2025, sortie iOS/Android en août 2026) et leviers de revenus multi-canaux.</p>
-            </div>
-            <span class="card-link">Ouvrir l'étude &#8594;</span>
-          </article>
-
-          <article class="paper-card clickable" onclick="switchView('lifecycle')">
-            <div>
-              <h3>Cycle &amp; Buy &amp; Play</h3>
-              <p>Arbitrage des canaux selon la maturité du titre : Lancement Buy-to-Play, Extension Mobile Premium, puis Back-Catalog, Cloud et acteurs hors-gaming.</p>
-            </div>
-            <span class="card-link">Explorer les phases &#8594;</span>
-          </article>
-
-          <article class="paper-card clickable" onclick="switchView('kpis')">
-            <div>
-              <h3>KPIs Distribution</h3>
-              <p>Indicateurs concrets du métier : MG Recoupment, Back-Catalog Ratio, Wishlist Conversion, Discount Lift, Rétention Mobile et Deal Cycle Time.</p>
-            </div>
-            <span class="card-link">Consulter les KPIs &#8594;</span>
-          </article>
-
-          <article class="paper-card clickable" onclick="switchView('plan90')">
-            <div>
-              <h3>90 premiers jours</h3>
-              <p>Feuille de route d'intégration progressive auprès du Head of Sales &amp; Biz Dev : immersion catalogue, partenaires existants, prospection et reporting.</p>
-            </div>
-            <span class="card-link">Voir l'approche &#8594;</span>
-          </article>
+        <div class="body-col">
+          <p>Ces notes s'appuient exclusivement sur des informations publiques afin d'illustrer une méthode de travail sur le cycle de vie d'un catalogue, les négociations partenaires et les indicateurs de distribution, sans présumer des contrats ni des outils internes déjà en place chez Plug In Digital.</p>
         </div>
       </div>
-    </section>
+
+      <div class="toc-list">
+        <div class="toc-row" onclick="switchView('case')">
+          <div class="toc-title">Caravan SandWitch</div>
+          <p>Lecture chronologique du déploiement réel du jeu et des leviers de distribution ouverts depuis le portage mobile d'août 2026.</p>
+          <span class="toc-go">Lire &#8594;</span>
+        </div>
+
+        <div class="toc-row" onclick="switchView('lifecycle')">
+          <div class="toc-title">Cycle &amp; Buy &amp; Play</div>
+          <p>Comment arbitrer les bons partenaires (stores, abonnements mobile, Cloud Gaming, acteurs hors-gaming) selon la maturité d'un titre.</p>
+          <span class="toc-go">Explorer &#8594;</span>
+        </div>
+
+        <div class="toc-row" onclick="switchView('kpis')">
+          <div class="toc-title">KPIs Distribution</div>
+          <p>Les indicateurs financiers et commerciaux suivis en distribution jeux vidéo : MG Recoupment, Back-Catalog Ratio, Discount Lift, Rétention Mobile.</p>
+          <span class="toc-go">Consulter &#8594;</span>
+        </div>
+
+        <div class="toc-row" onclick="switchView('plan90')">
+          <div class="toc-title">90 premiers jours</div>
+          <p>Approche d'intégration progressive auprès du Head of Sales &amp; Biz Dev, en commençant par l'écoute et l'audit du portefeuille existant.</p>
+          <span class="toc-go">Voir &#8594;</span>
+        </div>
+      </div>
+    </div>
   </main>
 
-  <!-- VIEW 2: CAS CARAVAN SANDWITCH -->
+  <!-- VIEW 2: CARAVAN SANDWITCH -->
   <main id="view-case" class="view-panel">
-    <section class="section">
-      <div class="container">
-        <span class="mono-tag">Étude sur un titre emblématique du groupe</span>
-        <h2>Caravan SandWitch : « Your games everywhere » en pratique</h2>
-        <p class="lead">Développé par Studio Plane Toast et édité par Dear Villagers (label de Plug In Digital), ce jeu narratif provençal offre un excellent cas d'école pour penser la monétisation en vagues successives.</p>
+    <div class="wrap">
+      <div class="eyebrow">Cas d'étude catalogue</div>
+      <h2>Caravan SandWitch, une trajectoire pensée pour durer</h2>
+      <p class="standfirst">Édité par Dear Villagers (Plug In Digital) et développé par Studio Plane Toast, le jeu montre concrètement comment un titre indépendant narratif peut multiplier ses relais de revenus sur plusieurs années.</p>
 
-        <div class="feature-spread">
-          <img src="assets/caravan_shot1.jpg" alt="Paysage méditerranéen de Caravan SandWitch">
-          <div class="feature-spread-body">
-            <span class="mono-tag pine">Dates clés vérifiées</span>
-            <h3>Trois jalons qui structurent la distribution</h3>
-            <p>Le 12 septembre 2024, le titre sort simultanément sur PC (Steam), PlayStation 5 et Nintendo Switch, s'appuyant sur une direction artistique solaire immédiatement identifiable.</p>
-            <p>Le 6 mars 2025, sa double victoire aux Pégases (Meilleur jeu vidéo indépendant et Meilleur premier jeu vidéo) renforce son attractivité lors des discussions avec les boutiques et plateformes partenaires.</p>
-            <p>Le 4 août 2026, son déploiement sur Mobile (iOS et Android) ouvre un second cycle d'audience, propice aux accords Mobile Premium, Cloud Gaming et Buy &amp; Play.</p>
+      <div class="diptych">
+        <img src="assets/caravan_shot1.jpg" alt="Paysage provençal de Caravan SandWitch">
+        <div class="diptych-aside">
+          <div>
+            <h3>Pourquoi ce titre comme fil conducteur</h3>
+            <p style="margin-top: 12px;">Son univers provençal lumineux, son absence de combat et sa reconnaissance critique en font un actif très lisible pour des partenaires bien au-delà des boutiques PC classiques.</p>
           </div>
-        </div>
-
-        <div class="grid-3">
-          <div class="petrol-card">
-            <span class="mono-tag">PC &amp; Console</span>
-            <h3>Capitaliser sur les temps forts</h3>
-            <p>Synchroniser la valorisation du double Pégases avec les soldes saisonnières Steam, PlayStation, Nintendo eShop et les bundles curatés (Humble Bundle) pour soutenir la conversion des wishlists.</p>
-          </div>
-          <div class="petrol-card">
-            <span class="mono-tag">Mobile Premium</span>
-            <h3>Élargir l'audience au-delà des consoles</h3>
-            <p>S'appuyer sur le portage iOS et Android d'août 2026 pour positionner le jeu auprès des abonnements mobile premium (Apple Arcade, Google Play Pass) et des sélections éditoriales.</p>
-          </div>
-          <div class="petrol-card">
-            <span class="mono-tag">Cloud &amp; Buy &amp; Play</span>
-            <h3>Ouvrir des relais hors industrie</h3>
-            <p>Son accessibilité sans combat et son univers chaleureux conviennent particulièrement aux catalogues Cloud (Orange Pass Jeux Vidéo, Blacknut, Utomik) et aux partenaires hors-gaming (télécoms, fidélité, culture).</p>
-          </div>
+          <p style="font-size: 13px; border-top: 1px solid rgba(255,255,255,0.2); padding-top: 14px;">PC · PS5 · Switch · iOS · Android</p>
         </div>
       </div>
-    </section>
+
+      <div class="editorial-row">
+        <div class="margin-label">
+          <strong>12 septembre 2024</strong>
+          Lancement initial<br>PC, PS5 &amp; Switch
+        </div>
+        <div class="body-col">
+          <p>Le titre sort simultanément sur Steam, PlayStation 5 et Nintendo Switch. Sur cette première fenêtre, l'enjeu commercial porte sur la conversion des wishlists, la visibilité sur les boutiques first-party et la protection du prix plein tarif.</p>
+        </div>
+      </div>
+
+      <div class="editorial-row">
+        <div class="margin-label">
+          <strong>6 mars 2025</strong>
+          Double Pégases<br>Indépendant &amp; Premier jeu
+        </div>
+        <div class="body-col">
+          <p>Les deux trophées obtenus aux Pégases offrent un argument concret lors des discussions avec les plateformes partenaires : ils facilitent les mises en avant éditoriales, les opérations promotionnelles saisonnières et les sélections de bundles curatés comme Humble Bundle.</p>
+        </div>
+      </div>
+
+      <div class="editorial-row">
+        <div class="margin-label">
+          <strong>4 août 2026</strong>
+          Extension Mobile<br>iOS &amp; Android
+        </div>
+        <div class="body-col">
+          <p>L'arrivée sur mobile ouvre un nouveau cycle d'exploitation. Une fois la base technique portée, le titre devient directement mobilisable pour les offres d'abonnement mobile premium (Apple Arcade, Google Play Pass), le Cloud Gaming (Orange Pass Jeux Vidéo, Blacknut, Utomik) et les accords Buy &amp; Play auprès d'acteurs hors industrie (opérateurs télécom, programmes de fidélité, plateformes culturelles).</p>
+        </div>
+      </div>
+    </div>
   </main>
 
-  <!-- VIEW 3: CYCLE DE VIE & BUY & PLAY -->
+  <!-- VIEW 3: CYCLE & BUY & PLAY -->
   <main id="view-lifecycle" class="view-panel">
-    <section class="section">
-      <div class="container">
-        <span class="mono-tag">Stratégie multi-plateformes</span>
-        <h2>Activer le bon partenaire au bon moment du cycle de vie</h2>
-        <p class="lead">En distribution digitale, chaque canal remplit un rôle précis selon l'âge du titre afin de maximiser le revenu net cumulé sans cannibaliser les ventes plein tarif.</p>
+    <div class="wrap">
+      <div class="eyebrow">Logique de distribution</div>
+      <h2>Arbitrer le bon canal au bon moment</h2>
+      <p class="standfirst">En distribution digitale, chaque partenaire intervient à un stade précis de la courbe de vie d'un jeu afin d'ajouter du revenu net sans cannibaliser les ventes directes.</p>
 
-        <div class="phase-bar">
-          <button class="phase-btn active" onclick="showPhase('launch', this)">Lancement PC &amp; Console (M0 à M+6)</button>
-          <button class="phase-btn" onclick="showPhase('mobile', this)">Extension Mobile Premium (M+12 à M+24)</button>
-          <button class="phase-btn" onclick="showPhase('backcat', this)">Back-Catalog, Cloud &amp; Buy &amp; Play (M+24+)</button>
-        </div>
-
-        <div class="phase-sheet" id="phase-content"></div>
+      <div class="phase-nav">
+        <button class="phase-link active" onclick="showPhase('launch', this)">Lancement PC &amp; Console (M0 à M+6)</button>
+        <button class="phase-link" onclick="showPhase('mobile', this)">Extension Mobile Premium (M+12 à M+24)</button>
+        <button class="phase-link" onclick="showPhase('backcat', this)">Back-Catalog, Cloud &amp; Buy &amp; Play (M+24+)</button>
       </div>
-    </section>
+
+      <div class="phase-layout" id="phase-content"></div>
+    </div>
   </main>
 
   <!-- VIEW 4: KPIS DISTRIBUTION -->
   <main id="view-kpis" class="view-panel">
-    <section class="section">
-      <div class="container">
-        <div style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 18px;">
-          <div>
-            <span class="mono-tag pine">Pilotage commercial &amp; financier</span>
-            <h2>Indicateurs métier en distribution jeux vidéo</h2>
-            <p class="lead">Sélection des indicateurs utilisés en édition et distribution pour suivre la rentabilité des accords partenaires, la tenue du fond de catalogue et la vélocité du pipeline.</p>
-          </div>
-          <div class="filter-bar">
-            <button class="filter-chip active" onclick="filterKpis('ALL', this)">Tous</button>
-            <button class="filter-chip" onclick="filterKpis('FINANCE', this)">Financier</button>
-            <button class="filter-chip" onclick="filterKpis('PC_CONSOLE', this)">PC &amp; Console</button>
-            <button class="filter-chip" onclick="filterKpis('MOBILE', this)">Mobile &amp; Abo</button>
-            <button class="filter-chip" onclick="filterKpis('OPS', this)">Opérations</button>
-          </div>
-        </div>
+    <div class="wrap">
+      <div class="eyebrow">Suivi &amp; performance</div>
+      <h2>Indicateurs métier en distribution jeux vidéo</h2>
+      <p class="standfirst">Un référentiel concret des métriques utilisées pour suivre la rentabilité des accords partenaires, la vitalité du fond de catalogue et la progression du pipeline commercial.</p>
 
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>Domaine</th>
-                <th>Indicateur (KPI)</th>
-                <th>Ce qu'il mesure</th>
-                <th>Décision commerciale associée</th>
-              </tr>
-            </thead>
-            <tbody id="kpi-body"></tbody>
-          </table>
-        </div>
+      <div class="kpi-filters">
+        <button class="kpi-filter active" onclick="filterKpis('ALL', this)">Tous les indicateurs</button>
+        <button class="kpi-filter" onclick="filterKpis('FINANCE', this)">Financier &amp; Contrats</button>
+        <button class="kpi-filter" onclick="filterKpis('PC_CONSOLE', this)">PC &amp; Console</button>
+        <button class="kpi-filter" onclick="filterKpis('MOBILE', this)">Mobile &amp; Abonnements</button>
+        <button class="kpi-filter" onclick="filterKpis('OPS', this)">Opérations BizDev</button>
       </div>
-    </section>
+
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 18%;">Domaine</th>
+            <th style="width: 24%;">Indicateur</th>
+            <th style="width: 29%;">Ce qu'il mesure</th>
+            <th style="width: 29%;">Décision associée</th>
+          </tr>
+        </thead>
+        <tbody id="kpi-body"></tbody>
+      </table>
+    </div>
   </main>
 
   <!-- VIEW 5: 90 PREMIERS JOURS -->
   <main id="view-plan90" class="view-panel">
-    <section class="section">
-      <div class="container">
-        <span class="mono-tag">Rattachement Head of Sales &amp; Biz Dev</span>
-        <h2>Approche des 90 premiers jours : écouter, structurer, négocier</h2>
-        <p class="lead">Une prise de poste centrée d'abord sur la compréhension fine du catalogue et des partenaires existants avant d'accélérer sur les nouvelles synergies.</p>
+    <div class="wrap">
+      <div class="eyebrow">Prise de poste · Head of Sales &amp; Biz Dev</div>
+      <h2>Les 90 premiers jours : écouter avant d'accélérer</h2>
+      <p class="standfirst">Une montée en puissance progressive centrée sur la connaissance fine du catalogue Plug In Digital, la continuité avec les partenaires existants et la rigueur de suivi.</p>
 
-        <div class="grid-3" style="margin-top: 26px;">
-          <div class="paper-card">
-            <div>
-              <span class="mono-tag pine">Jours 1 à 30</span>
-              <h3>Immersion catalogue et partenaires</h3>
-              <p>Prise en main des droits disponibles (Mobile, PC, Console, Cloud) sur les titres Dear Villagers, Twin Sails et distribués, rencontre des partenaires existants et mise à jour des documents internes BizDev.</p>
-            </div>
-          </div>
-
-          <div class="paper-card">
-            <div>
-              <span class="mono-tag">Jours 31 à 60</span>
-              <h3>Prospection et synergies Buy &amp; Play</h3>
-              <p>Ouverture de discussions qualifiées avec de nouveaux partenaires Mobile, PC, Console et acteurs hors-gaming. Étude des modèles adaptés (MG, Flat Fee, Revenue Share) et contact continu avec les comptes actifs.</p>
-            </div>
-          </div>
-
-          <div class="paper-card">
-            <div>
-              <span class="mono-tag pine">Jours 61 à 90</span>
-              <h3>Négociations et suivi par KPIs</h3>
-              <p>Conduite des premières négociations prioritaires jusqu'à la signature, suivi consolidé des indicateurs de performance (recoupment, revenu incrémental, délai de deal) et partage d'une veille marché régulière.</p>
-            </div>
-          </div>
+      <div class="editorial-row" style="margin-top: 32px;">
+        <div class="margin-label">
+          <strong>Jours 1 à 30</strong>
+          Immersion catalogue<br>&amp; partenaires existants
+        </div>
+        <div class="body-col">
+          <p>Appropriation complète des droits disponibles sur Mobile, PC, Console et Cloud (labels Dear Villagers, Twin Sails et catalogue distribué), prise de contact avec les comptes partenaires actifs et mise à jour des documents internes de Business Development en accord avec les priorités du Head of Sales &amp; Biz Dev.</p>
         </div>
       </div>
-    </section>
+
+      <div class="editorial-row">
+        <div class="margin-label">
+          <strong>Jours 31 à 60</strong>
+          Prospection ciblée<br>&amp; synergies Buy &amp; Play
+        </div>
+        <div class="body-col">
+          <p>Ouverture de discussions qualifiées avec de nouveaux partenaires Mobile, PC, Console et acteurs Buy &amp; Play au sein comme en dehors de l'industrie. Étude des modèles économiques pertinents (Minimum Garanti, Flat Fee, Revenue Share) et maintien d'un rythme régulier de suivi sur le portefeuille existant.</p>
+        </div>
+      </div>
+
+      <div class="editorial-row">
+        <div class="margin-label">
+          <strong>Jours 61 à 90</strong>
+          Négociations prioritaires<br>&amp; reporting KPIs
+        </div>
+        <div class="body-col">
+          <p>Conduite des premières négociations prioritaires jusqu'à la signature en lien avec les équipes juridiques, marketing et production, restitution structurée des indicateurs clés (recoupment, revenu incrémental, cycle de deal) et partage d'une veille marché continue.</p>
+        </div>
+      </div>
+    </div>
   </main>
 
   <footer>
     <div class="footer-inner">
-      <span>Carnet de candidature non commercial réalisé par Paul Bengherbi pour Plug In Digital. Caravan SandWitch et ses visuels appartiennent à Studio Plane Toast et Dear Villagers / Plug In Digital.</span>
+      <span>Notes de candidature non commerciales · Paul Bengherbi pour Plug In Digital · Visuels Caravan SandWitch propriété de Studio Plane Toast et Dear Villagers.</span>
       <span>bengherbi.paul@gmail.com · 07 67 05 42 51 · Aix-en-Provence / Montpellier</span>
     </div>
   </footer>
@@ -676,9 +594,9 @@
   <script>
     function switchView(name) {
       document.querySelectorAll('.view-panel').forEach(p => p.classList.remove('active'));
-      document.querySelectorAll('.nav-item[data-view]').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('nav.primary button[data-view]').forEach(b => b.classList.remove('active'));
       const panel = document.getElementById('view-' + name);
-      const btn = document.querySelector(`.nav-item[data-view="${name}"]`);
+      const btn = document.querySelector(`nav.primary button[data-view="${name}"]`);
       if (panel) panel.classList.add('active');
       if (btn) btn.classList.add('active');
       window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -686,62 +604,51 @@
 
     const PHASES = {
       launch: {
-        tag: 'Mois 0 à 6 · Revenu direct & visibilité',
         title: 'Lancement PC & Console (Buy-to-Play)',
-        desc: 'À la sortie d\'un titre comme Caravan SandWitch (septembre 2024 sur Steam, PS5 et Nintendo Switch), la priorité commerciale consiste à maximiser la visibilité sur les boutiques principales et à protéger le prix de lancement.',
-        model: 'Vente à l\'unité (Buy-to-Play) après commission boutique (30 % standard). Suivi serré du recouvrement des avances éditeur et des frais de lancement.',
+        desc: 'Lors des six premiers mois d\'un jeu comme Caravan SandWitch (septembre 2024 sur Steam, PS5 et Nintendo Switch), l\'objectif est de sécuriser la mise en avant sur les boutiques principales et de préserver la valeur du prix de sortie. Les accords promotionnels trop précoces sont évités afin d\'accélérer l\'amortissement des coûts de lancement.',
+        model: 'Vente à l\'unité (Buy-to-Play) après commission store (30 % standard). Suivi serré du recoupment des avances et des frais marketing.',
         channels: 'Steam, Epic Games Store, GOG, PlayStation Store, Nintendo eShop et revendeurs officiels de clés PC.',
-        kpis: 'Wishlist-to-Purchase Conversion Rate, conversion page store, Refund Rate et Recoupment Velocity.'
+        kpis: 'Wishlist-to-Purchase Conversion Rate, taux de conversion page boutique, Refund Rate et Recoupment Velocity.'
       },
       mobile: {
-        tag: 'Mois 12 à 24 · Nouveaux publics & abonnements',
         title: 'Extension Mobile Premium (iOS & Android)',
-        desc: 'Une fois le premier cycle PC/Console installé et la crédibilité renforcée par les prix (double Pégases 2025), le portage mobile (août 2026 pour Caravan SandWitch) touche des joueurs qui ne possèdent pas de console.',
-        model: 'Achat premium sur App Store et Google Play, ou accord de licence avec Minimum Garanti (MG) / Flat Fee auprès des services d\'abonnement mobile.',
-        channels: 'App Store, Google Play, Apple Arcade, Google Play Pass, stores Android alternatifs et partenaires constructeurs.',
-        kpis: 'Recouvrement du coût de portage, rétention D1 / D7 / D30, ARPU / ARPPU et ratio LTV / CAC.'
+        desc: 'Une fois la première vague PC et Console consolidée et la notoriété appuyée par des récompenses (double Pégases 2025), le portage mobile (août 2026) permet d\'atteindre un public différent qui joue principalement sur smartphone ou tablette.',
+        model: 'Achat premium sur App Store et Google Play, ou accord avec Minimum Garanti / Flat Fee sur les plateformes d\'abonnement mobile.',
+        channels: 'App Store, Google Play, Apple Arcade, Google Play Pass, stores Android alternatifs et constructeurs.',
+        kpis: 'Recouvrement du coût de portage mobile, rétention D1 / D7 / D30, ARPU / ARPPU et ratio LTV / CAC.'
       },
       backcat: {
-        tag: 'Mois 24+ · Monétisation long-tail & hors-gaming',
-        title: 'Back-Catalog, Cloud Gaming & Buy & Play',
-        desc: 'Passé deux ans, le fond de catalogue devient un moteur de rentabilité récurrente. Les accords Cloud, bundles et partenariats Buy & Play hors-gaming apportent du revenu incrémental net avec une faible charge marketing.',
-        model: 'Flat Fee (forfait garanti), Minimum Garanti sur sélection de catalogue ou partage de revenus indexé sur le temps de jeu (Usage Share) et les bundles.',
-        channels: 'Orange Pass Jeux Vidéo, Blacknut, Utomik, GeForce NOW, Humble Bundle, Fanatical, opérateurs télécom et programmes de fidélité.',
-        kpis: 'Back-Catalog Long-Tail Ratio, revenu incrémental net par partenaire et Discount Lift sur les campagnes promo.'
+        title: 'Valorisation Back-Catalog, Cloud & Buy & Play',
+        desc: 'Au-delà de deux ans, le fond de catalogue devient un pilier de marge récurrente. Les plateformes de Cloud Gaming, les bundles et les partenaires Buy & Play hors-gaming génèrent du revenu incrémental net tout en faisant découvrir la marque à de nouveaux joueurs.',
+        model: 'Flat Fee (forfait garanti), Minimum Garanti sur sélection de titres ou partage de revenus indexé sur le temps de jeu (Usage Share).',
+        channels: 'Orange Pass Jeux Vidéo, Blacknut, Utomik, GeForce NOW, Humble Bundle, Fanatical, opérateurs télécom et programmes fidélité.',
+        kpis: 'Back-Catalog Long-Tail Ratio, revenu incrémental net par partenaire et Discount Lift lors des promotions.'
       }
     };
 
     function showPhase(key, btn) {
-      document.querySelectorAll('.phase-btn').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.phase-link').forEach(b => b.classList.remove('active'));
       if (btn) btn.classList.add('active');
       const d = PHASES[key];
       document.getElementById('phase-content').innerHTML = `
-        <span class="mono-tag pine">${d.tag}</span>
-        <h3>${d.title}</h3>
-        <p style="font-size: 15px; color: var(--ink-muted); max-width: 820px;">${d.desc}</p>
-        <div class="phase-cols">
-          <div class="phase-box">
-            <strong>Modèle économique</strong>
-            <p>${d.model}</p>
-          </div>
-          <div class="phase-box">
-            <strong>Canaux et partenaires</strong>
-            <p>${d.channels}</p>
-          </div>
-          <div class="phase-box">
-            <strong>KPIs prioritaires</strong>
-            <p>${d.kpis}</p>
-          </div>
+        <div>
+          <h3>${d.title}</h3>
+          <p style="font-size: 16px; color: var(--ink); margin-top: 12px;">${d.desc}</p>
         </div>
+        <dl class="spec-list">
+          <div class="spec-item"><dt>Modèle économique</dt><dd>${d.model}</dd></div>
+          <div class="spec-item"><dt>Canaux et partenaires</dt><dd>${d.channels}</dd></div>
+          <div class="spec-item"><dt>KPIs prioritaires</dt><dd>${d.kpis}</dd></div>
+        </dl>
       `;
     }
 
     const KPIS = [
-      { cat: 'FINANCE', domain: 'Financier', kpi: 'MG Recoupment Velocity', measure: 'Vitesse de recouvrement du Minimum Garanti et des frais de portage ou de mise en ligne.', action: 'Calibrer les futures avances et suivre le passage au palier de Revenue Share post-recoupment.' },
-      { cat: 'FINANCE', domain: 'Financier', kpi: 'Back-Catalog Long-Tail Ratio', measure: 'Part du chiffre d\'affaires net générée par les jeux sortis depuis plus de 12 à 24 mois.', action: 'Sélectionner les titres prioritaires à placer dans les accords Cloud, Bundles et Buy & Play.' },
-      { cat: 'FINANCE', domain: 'Financier', kpi: 'Revenu incrémental net par canal', measure: 'Revenu additionnel généré hors boutiques principales (opérateurs télécom, Cloud, bundles).', action: 'Renégocier les reconductions ou concentrer l\'effort commercial sur les partenaires les plus rentables.' },
-      { cat: 'PC_CONSOLE', domain: 'PC & Console', kpi: 'Wishlist-to-Purchase & Conversion Store', measure: 'Taux de transformation des wishlists et des visites sur Steam, PlayStation et Nintendo eShop.', action: 'Ajuster les paliers promotionnels, les visuels boutique et la coordination marketing.' },
-      { cat: 'PC_CONSOLE', domain: 'PC & Console', kpi: 'Discount Lift & Refund Rate', measure: 'Impact réel des remises sur le revenu net, croisé avec le taux de remboursement.', action: 'Optimiser le calendrier de soldes sans dégrader la valeur perçue du catalogue.' },
+      { cat: 'FINANCE', domain: 'Financier', kpi: 'MG Recoupment Velocity', measure: 'Vitesse de recouvrement du Minimum Garanti et des frais de portage ou de mise en ligne.', action: 'Calibrer les avances suivantes et suivre le passage au palier de Revenue Share post-recoupment.' },
+      { cat: 'FINANCE', domain: 'Financier', kpi: 'Back-Catalog Long-Tail Ratio', measure: 'Part du chiffre d\'affaires net générée par les jeux sortis depuis plus de 12 à 24 mois.', action: 'Identifier les titres prioritaires à placer dans les accords Cloud, Bundles et Buy & Play.' },
+      { cat: 'FINANCE', domain: 'Financier', kpi: 'Revenu incrémental net par canal', measure: 'Revenu additionnel généré hors boutiques principales (télécoms, Cloud, bundles).', action: 'Renégocier les reconductions ou concentrer l\'effort commercial sur les partenaires les plus rentables.' },
+      { cat: 'PC_CONSOLE', domain: 'PC & Console', kpi: 'Wishlist-to-Purchase & Conversion Store', measure: 'Taux de transformation des wishlists et visites sur Steam, PlayStation et Nintendo eShop.', action: 'Ajuster les paliers promotionnels, les visuels store et la coordination marketing.' },
+      { cat: 'PC_CONSOLE', domain: 'PC & Console', kpi: 'Discount Lift & Refund Rate', measure: 'Effet réel des remises sur le revenu net, croisé avec le taux de remboursement.', action: 'Optimiser le calendrier de soldes sans dégrader la valeur perçue du catalogue.' },
       { cat: 'MOBILE', domain: 'Mobile & Abo', kpi: 'Rétention D1 / D7 / D30 & Usage Share', measure: 'Engagement réel sur iOS et Android et part de temps de jeu sur les offres par abonnement.', action: 'Appuyer les discussions de renouvellement avec Apple Arcade, Google Play Pass ou Orange Jeux.' },
       { cat: 'MOBILE', domain: 'Mobile & Abo', kpi: 'ARPU / ARPPU & LTV / CAC', measure: 'Revenu moyen par utilisateur payant comparé au coût d\'acquisition sur mobile.', action: 'Vérifier la rentabilité d\'une campagne d\'acquisition ou privilégier un accord Flat Fee.' },
       { cat: 'OPS', domain: 'Opérations', kpi: 'Deal Cycle Time & Renouvellement', measure: 'Délai moyen de la prospection à la mise en ligne, et part des partenaires existants renouvelés.', action: 'Fluidifier les échanges internes (juridique, production, marketing) et la documentation BizDev.' }
@@ -751,7 +658,7 @@
       const list = cat === 'ALL' ? KPIS : KPIS.filter(k => k.cat === cat);
       document.getElementById('kpi-body').innerHTML = list.map(k => `
         <tr>
-          <td><strong>${k.domain}</strong></td>
+          <td>${k.domain}</td>
           <td><strong>${k.kpi}</strong></td>
           <td>${k.measure}</td>
           <td>${k.action}</td>
@@ -760,12 +667,12 @@
     }
 
     function filterKpis(cat, btn) {
-      document.querySelectorAll('.filter-chip').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.kpi-filter').forEach(b => b.classList.remove('active'));
       if (btn) btn.classList.add('active');
       renderKpis(cat);
     }
 
-    showPhase('launch', document.querySelector('.phase-btn'));
+    showPhase('launch', document.querySelector('.phase-link'));
     renderKpis('ALL');
   </script>
 </body>
